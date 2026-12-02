@@ -1,0 +1,172 @@
+test_cancel_after_workbook_creation_before_verification_leaves_nothing (tests.integration.test_corrections.AtomicOutput.test_cancel_after_workbook_creation_before_verification_leaves_nothing) ... ok
+test_cancel_during_publish_stage_leaves_nothing (tests.integration.test_corrections.AtomicOutput.test_cancel_during_publish_stage_leaves_nothing) ... ok
+ok
+ok
+test_success_publishes_atomically_and_cleans_temp (tests.integration.test_corrections.AtomicOutput.test_success_publishes_atomically_and_cleans_temp) ... ok
+ok
+test_1904_serial_conversion_equals_1900 (tests.integration.test_corrections.DateSystems.test_1904_serial_conversion_equals_1900) ... ok
+test_full_report_from_1904_source_verifies_and_uses_standard_epoch (tests.integration.test_corrections.DateSystems.test_full_report_from_1904_source_verifies_and_uses_standard_epoch) ... ok
+test_same_visit_gives_identical_results_in_1900_and_1904_workbooks (tests.integration.test_corrections.DateSystems.test_same_visit_gives_identical_results_in_1900_and_1904_workbooks) ... ok
+test_serials_in_leap_defect_zone_and_garbage_are_invalid (tests.integration.test_corrections.DateSystems.test_serials_in_leap_defect_zone_and_garbage_are_invalid) ... ok
+test_missing_workbook_parts (tests.integration.test_corrections.MalformedWorkbooks.test_missing_workbook_parts) ... inspect failed: KeyError
+ok
+test_truncated_sheet_xml_gives_friendly_failure_not_crash (tests.integration.test_corrections.MalformedWorkbooks.test_truncated_sheet_xml_gives_friendly_failure_not_crash) ... inspect failed: XMLSyntaxError
+ok
+test_xml_entity_bomb_does_not_expand (tests.integration.test_corrections.MalformedWorkbooks.test_xml_entity_bomb_does_not_expand) ... ok
+test_each_month_from_one_combined_source_no_double_counting_and_no_split_encounters (tests.integration.test_corrections.MonthlyFromCombinedSource.test_each_month_from_one_combined_source_no_double_counting_and_no_split_encounters) ... ok
+test_two_independent_workbooks_from_one_source (tests.integration.test_corrections.MonthlyFromCombinedSource.test_two_independent_workbooks_from_one_source) ... ok
+test_detail_table_overflows_to_continuation_sheets_without_loss (tests.integration.test_corrections.RowLimitOverflow.test_detail_table_overflows_to_continuation_sheets_without_loss) ... ok
+test_conflicting_admission_dates_excluded (tests.integration.test_corrections.TimestampPolicy.test_conflicting_admission_dates_excluded) ... ok
+test_conflicting_discharge_dates_excluded (tests.integration.test_corrections.TimestampPolicy.test_conflicting_discharge_dates_excluded) ... ok
+test_negative_los_excluded (tests.integration.test_corrections.TimestampPolicy.test_negative_los_excluded) ... ok
+test_null_vital_placeholder_row_is_not_an_actual_vital (tests.integration.test_corrections.TimestampPolicy.test_null_vital_placeholder_row_is_not_an_actual_vital) ... ok
+test_partially_invalid_admission_excluded (tests.integration.test_corrections.TimestampPolicy.test_partially_invalid_admission_excluded) ... ok
+test_partially_missing_discharge_is_not_scored_from_convenient_rows (tests.integration.test_corrections.TimestampPolicy.test_partially_missing_discharge_is_not_scored_from_convenient_rows) ... ok
+test_unreadable_vital_time_makes_visit_unscorable (tests.integration.test_corrections.TimestampPolicy.test_unreadable_vital_time_makes_visit_unscorable) ... ok
+test_vitals_before_admission_and_after_discharge_are_counted_and_never_timely (tests.integration.test_corrections.TimestampPolicy.test_vitals_before_admission_and_after_discharge_are_counted_and_never_timely) ... ok
+ok
+test_forced_termination_when_worker_ignores_cooperative_cancel (tests.integration.test_corrections.WorkerProcess.test_forced_termination_when_worker_ignores_cooperative_cancel) ... ok
+test_second_job_refused_while_one_is_active (tests.integration.test_corrections.WorkerProcess.test_second_job_refused_while_one_is_active) ... ok
+test_shutdown_stops_running_worker (tests.integration.test_corrections.WorkerProcess.test_shutdown_stops_running_worker) ... ok
+test_worker_completes_and_publishes (tests.integration.test_corrections.WorkerProcess.test_worker_completes_and_publishes) ... ok
+test_worker_crash_is_detected_and_reported (tests.integration.test_corrections.WorkerProcess.test_worker_crash_is_detected_and_reported) ... worker exited with code -9 and no result
+ok
+test_cancel_leaves_no_output (tests.integration.test_pipeline.FullRun.test_cancel_leaves_no_output) ... ok
+ok
+test_output_may_not_overwrite_input (tests.integration.test_pipeline.FullRun.test_output_may_not_overwrite_input) ... ok
+test_duplicate_header_is_a_collision_not_silently_dropped (tests.integration.test_pipeline.Schema.test_duplicate_header_is_a_collision_not_silently_dropped) ... ok
+test_formatting_variant_is_recognised_automatically_but_unknown_is_not (tests.integration.test_pipeline.Schema.test_formatting_variant_is_recognised_automatically_but_unknown_is_not) ... ok
+test_missing_required_column_message (tests.integration.test_pipeline.Schema.test_missing_required_column_message) ... ok
+ok
+test_conflicting_overlap_blocks (tests.integration.test_pipeline.Sheets.test_conflicting_overlap_blocks) ... ok
+test_contained_hidden_sheet_not_double_counted (tests.integration.test_pipeline.Sheets.test_contained_hidden_sheet_not_double_counted) ... ok
+test_header_not_in_row_one_and_sheet_not_first (tests.integration.test_pipeline.Sheets.test_header_not_in_row_one_and_sheet_not_first) ... ok
+test_identical_and_disjoint_and_partial (tests.integration.test_pipeline.Sheets.test_identical_and_disjoint_and_partial) ... ok
+test_repeated_timestamps_within_one_sheet_are_kept (tests.integration.test_pipeline.Sheets.test_repeated_timestamps_within_one_sheet_are_kept) ... ok
+test_visit_split_across_sheets_is_combined (tests.integration.test_pipeline.Sheets.test_visit_split_across_sheets_is_combined) ... ok
+test_admission_outside_month_not_in_cohort (tests.integration.test_pipeline.Visits.test_admission_outside_month_not_in_cohort) ... ok
+test_cohort_uses_admission_and_does_not_truncate_los (tests.integration.test_pipeline.Visits.test_cohort_uses_admission_and_does_not_truncate_los) ... ok
+test_conflicting_site_excluded_not_assigned (tests.integration.test_pipeline.Visits.test_conflicting_site_excluded_not_assigned) ... ok
+test_critical_10h_visit (tests.integration.test_pipeline.Visits.test_critical_10h_visit) ... ok
+test_identifiers_keep_precision_and_text (tests.integration.test_pipeline.Visits.test_identifiers_keep_precision_and_text) ... ok
+test_invalid_timestamps (tests.integration.test_pipeline.Visits.test_invalid_timestamps) ... ok
+test_invalid_wards_exclude_whole_visit (tests.integration.test_pipeline.Visits.test_invalid_wards_exclude_whole_visit) ... ok
+test_missing_discharge_is_flagged_not_invented (tests.integration.test_pipeline.Visits.test_missing_discharge_is_flagged_not_invented) ... ok
+test_mixed_wards_critical_if_any_critical (tests.integration.test_pipeline.Visits.test_mixed_wards_critical_if_any_critical) ... ok
+test_multiple_genuine_readings_one_visit (tests.integration.test_pipeline.Visits.test_multiple_genuine_readings_one_visit) ... ok
+test_negative_los (tests.integration.test_pipeline.Visits.test_negative_los) ... ok
+test_noncritical_10h_visit (tests.integration.test_pipeline.Visits.test_noncritical_10h_visit) ... ok
+test_observation_case_insensitive (tests.integration.test_pipeline.Visits.test_observation_case_insensitive) ... ok
+test_optional_exclude_policy_counts_but_removes (tests.integration.test_pipeline.Visits.test_optional_exclude_policy_counts_but_removes) ... ok
+test_priority3_excluded_int_and_text (tests.integration.test_pipeline.Visits.test_priority3_excluded_int_and_text) ... ok
+test_reconciliation_checks_pass (tests.integration.test_pipeline.Visits.test_reconciliation_checks_pass) ... ok
+test_same_mrno_different_visitno_are_separate_visits (tests.integration.test_pipeline.Visits.test_same_mrno_different_visitno_are_separate_visits) ... ok
+test_site_average_los_is_visit_weighted (tests.integration.test_pipeline.Visits.test_site_average_los_is_visit_weighted) ... ok
+test_site_status_exactly_50_is_compliant (tests.integration.test_pipeline.Visits.test_site_status_exactly_50_is_compliant) ... ok
+test_text_visitno_retained_verbatim_and_flagged (tests.integration.test_pipeline.Visits.test_text_visitno_retained_verbatim_and_flagged) ... ok
+test_text_visitno_visits_keyed_by_mrno_and_text (tests.integration.test_pipeline.Visits.test_text_visitno_visits_keyed_by_mrno_and_text) ... ok
+test_unusable_visitno_excluded (tests.integration.test_pipeline.Visits.test_unusable_visitno_excluded) ... ok
+test_ward_source_values_preserved_exactly (tests.integration.test_pipeline.Visits.test_ward_source_values_preserved_exactly) ... ok
+test_zero_expected_visit_is_compliant_baseline (tests.integration.test_pipeline.Visits.test_zero_expected_visit_is_compliant_baseline) ... ok
+test_large_synthetic_workbook_end_to_end (tests.integration.test_readback_and_scale.LargeWorkbook.test_large_synthetic_workbook_end_to_end) ... 
+large run: 27s, peak 235 MB, output 4.1 MB
+ok
+test_launch_background_job_cancel_and_clean_shutdown (tests.integration.test_readback_and_scale.LaunchAndShutdown.test_launch_background_job_cancel_and_clean_shutdown) ... skipped 'slow: set CLVCR_RUN_SMOKE=1'
+ok
+test_er_and_loc_code_conflict_blocks_until_policy (tests.integration.test_smart.DatasetBStyle.test_er_and_loc_code_conflict_blocks_until_policy) ... ok
+test_loc_code_alone_maps_to_ER (tests.integration.test_smart.DatasetBStyle.test_loc_code_alone_maps_to_ER) ... ok
+test_profile_approval_does_not_apply_to_other_layouts (tests.integration.test_smart.DatasetBStyle.test_profile_approval_does_not_apply_to_other_layouts) ... ok
+test_visit_date_requires_approval_then_generates_with_3_of_5 (tests.integration.test_smart.DatasetBStyle.test_visit_date_requires_approval_then_generates_with_3_of_5) ... ok
+ok
+ok
+test_job_manager_never_exposes_output_after_failure (tests.integration.test_smart.FailedStateAndGui.test_job_manager_never_exposes_output_after_failure) ... ok
+test_server_refuses_download_for_failed_or_missing_job (tests.integration.test_smart.FailedStateAndGui.test_server_refuses_download_for_failed_or_missing_job) ... ok
+test_dropped_visit_row_detected (tests.integration.test_smart.ManagementWorkbook.test_dropped_visit_row_detected) ... ok
+test_every_eligible_visit_individually_and_zero_expected_visit (tests.integration.test_smart.ManagementWorkbook.test_every_eligible_visit_individually_and_zero_expected_visit) ... ok
+test_exactly_three_sheets_no_raw (tests.integration.test_smart.ManagementWorkbook.test_exactly_three_sheets_no_raw) ... ok
+ok
+test_no_frozen_panes_filters_charts_formulas (tests.integration.test_smart.ManagementWorkbook.test_no_frozen_panes_filters_charts_formulas) ... ok
+test_site_aggregation_matches_visits (tests.integration.test_smart.ManagementWorkbook.test_site_aggregation_matches_visits) ... ok
+test_tampering_with_detail_is_detected_by_verification (tests.integration.test_smart.ManagementWorkbook.test_tampering_with_detail_is_detected_by_verification) ... ok
+test_preflight_reports_full_scan_months_priorities_without_generating (tests.integration.test_smart.PreflightAndMonths.test_preflight_reports_full_scan_months_priorities_without_generating) ... ok
+test_staged_data_reused_second_time (tests.integration.test_smart.PreflightAndMonths.test_staged_data_reused_second_time) ... ok
+test_two_months_two_workbooks_via_generate_month (tests.integration.test_smart.PreflightAndMonths.test_two_months_two_workbooks_via_generate_month) ... ok
+test_oct_p_prefixed_and_nov_numeric_in_one_workbook (tests.integration.test_smart.PriorityEndToEnd.test_oct_p_prefixed_and_nov_numeric_in_one_workbook) ... ok
+test_p_prefixed_priorities_are_eligible_and_p3_excluded (tests.integration.test_smart.PriorityEndToEnd.test_p_prefixed_priorities_are_eligible_and_p3_excluded) ... ok
+test_small_unknown_rate_can_be_excluded_only_under_explicit_policy (tests.integration.test_smart.PriorityEndToEnd.test_small_unknown_rate_can_be_excluded_only_under_explicit_policy) ... ok
+test_unknown_priority_blocks_and_never_defaults (tests.integration.test_smart.PriorityEndToEnd.test_unknown_priority_blocks_and_never_defaults) ... ok
+test_all_excluded_reports_reasons_and_publishes_nothing (tests.integration.test_smart.ZeroEligibleProtection.test_all_excluded_reports_reasons_and_publishes_nothing) ... ok
+test_reconciliation_fails_when_nothing_eligible (tests.integration.test_smart.ZeroEligibleProtection.test_reconciliation_fails_when_nothing_eligible) ... ok
+test_wrong_month_gives_diagnostic_failure_not_green_reconciliation (tests.integration.test_smart.ZeroEligibleProtection.test_wrong_month_gives_diagnostic_failure_not_green_reconciliation) ... ok
+test_reproduces_benchmark (tests.regression.test_october.October.test_reproduces_benchmark) ... skipped 'regression files / flag not set'
+test_spec_examples (tests.unit.test_independent_oracle.HandComputed.test_spec_examples) ... ok
+test_random_visits_agree_field_by_field (tests.unit.test_independent_oracle.RandomAgainstOracle.test_random_visits_agree_field_by_field) ... ok
+test_boundaries_not_rounded (tests.unit.test_monitoring.ExpectedVitals.test_boundaries_not_rounded) ... ok
+test_los_exactly_one_interval_requires_one_vital (tests.unit.test_monitoring.ExpectedVitals.test_los_exactly_one_interval_requires_one_vital) ... ok
+test_los_shorter_than_interval_is_zero_expected_and_compliant (tests.unit.test_monitoring.ExpectedVitals.test_los_shorter_than_interval_is_zero_expected_and_compliant) ... ok
+test_table_from_specification (tests.unit.test_monitoring.ExpectedVitals.test_table_from_specification) ... ok
+test_admission_timestamp_is_not_a_vital (tests.unit.test_monitoring.Timing.test_admission_timestamp_is_not_a_vital) ... ok
+test_all_or_nothing_even_when_timely_count_is_enough (tests.unit.test_monitoring.Timing.test_all_or_nothing_even_when_timely_count_is_enough) ... ok
+test_final_gap_to_discharge_exceeding_interval (tests.unit.test_monitoring.Timing.test_final_gap_to_discharge_exceeding_interval) ... ok
+test_five_expected_five_timely (tests.unit.test_monitoring.Timing.test_five_expected_five_timely) ... ok
+test_five_expected_four_timely (tests.unit.test_monitoring.Timing.test_five_expected_four_timely) ... ok
+test_five_expected_one_late (tests.unit.test_monitoring.Timing.test_five_expected_one_late) ... ok
+test_missing_late_never_negative_and_capped_at_expected (tests.unit.test_monitoring.Timing.test_missing_late_never_negative_and_capped_at_expected) ... ok
+test_multiple_early_readings_then_excessive_gap (tests.unit.test_monitoring.Timing.test_multiple_early_readings_then_excessive_gap) ... ok
+test_multiple_genuine_readings_each_counted (tests.unit.test_monitoring.Timing.test_multiple_genuine_readings_each_counted) ... ok
+test_negative_los_rejected (tests.unit.test_monitoring.Timing.test_negative_los_rejected) ... ok
+test_no_vitals (tests.unit.test_monitoring.Timing.test_no_vitals) ... ok
+test_noncritical_boundaries (tests.unit.test_monitoring.Timing.test_noncritical_boundaries) ... ok
+test_one_second_late_is_late (tests.unit.test_monitoring.Timing.test_one_second_late_is_late) ... ok
+test_vital_after_discharge_never_timely (tests.unit.test_monitoring.Timing.test_vital_after_discharge_never_timely) ... ok
+test_vital_before_admission_never_timely (tests.unit.test_monitoring.Timing.test_vital_before_admission_never_timely) ... ok
+test_vital_exactly_on_boundary_is_timely (tests.unit.test_monitoring.Timing.test_vital_exactly_on_boundary_is_timely) ... ok
+test_format_labels (tests.unit.test_priority.PriorityParsing.test_format_labels) ... ok
+test_recognised_formats (tests.unit.test_priority.PriorityParsing.test_recognised_formats) ... ok
+test_rejected_never_converted (tests.unit.test_priority.PriorityParsing.test_rejected_never_converted) ... ok
+test_formatting_variants (tests.unit.test_schema_mapper.LevelA.test_formatting_variants) ... ok
+test_mrno_vs_MRNO_end_to_end_mapping (tests.unit.test_schema_mapper.LevelA.test_mrno_vs_MRNO_end_to_end_mapping) ... ok
+test_both_er_and_loc_code_keeps_both_and_compares (tests.unit.test_schema_mapper.LevelB.test_both_er_and_loc_code_keeps_both_and_compares) ... ok
+test_loc_code_maps_to_ER (tests.unit.test_schema_mapper.LevelB.test_loc_code_maps_to_ER) ... ok
+test_reviewer_can_pick_loc_code_on_dual_columns (tests.unit.test_schema_mapper.LevelB.test_reviewer_can_pick_loc_code_on_dual_columns) ... ok
+test_applied_only_with_approved_profile (tests.unit.test_schema_mapper.LevelC.test_applied_only_with_approved_profile) ... ok
+test_revoked_mapping_not_applied (tests.unit.test_schema_mapper.LevelC.test_revoked_mapping_not_applied) ... ok
+test_visit_date_never_automatic (tests.unit.test_schema_mapper.LevelC.test_visit_date_never_automatic) ... ok
+test_collision_resolved_by_reviewer_selection (tests.unit.test_schema_mapper.LevelD.test_collision_resolved_by_reviewer_selection) ... ok
+test_duplicate_normalised_headers_are_a_blocking_collision (tests.unit.test_schema_mapper.LevelD.test_duplicate_normalised_headers_are_a_blocking_collision) ... ok
+test_exact_duplicate_header_collision (tests.unit.test_schema_mapper.LevelD.test_exact_duplicate_header_collision) ... ok
+test_unknown_header_listed_with_candidates_never_mapped (tests.unit.test_schema_mapper.LevelD.test_unknown_header_listed_with_candidates_never_mapped) ... ok
+test_approval_is_profile_scoped_revocable_and_audited (tests.unit.test_schema_mapper.RegistryScope.test_approval_is_profile_scoped_revocable_and_audited) ... ok
+test_approval_requires_reviewer_and_reason (tests.unit.test_schema_mapper.RegistryScope.test_approval_requires_reviewer_and_reason) ... ok
+ok
+test_filename_sanitised (tests.unit.test_security.GuardUnits.test_filename_sanitised) ... ok
+test_host_and_origin (tests.unit.test_security.GuardUnits.test_host_and_origin) ... ok
+test_macro_workbook_rejected (tests.unit.test_security.GuardUnits.test_macro_workbook_rejected) ... ok
+test_within (tests.unit.test_security.GuardUnits.test_within) ... ok
+test_zip_bomb_rejected (tests.unit.test_security.GuardUnits.test_zip_bomb_rejected) ... ok
+test_cross_origin_post_rejected (tests.unit.test_security.ServerApi.test_cross_origin_post_rejected) ... ok
+test_page_has_no_external_resources_and_csp (tests.unit.test_security.ServerApi.test_page_has_no_external_resources_and_csp) ... ok
+test_server_bound_to_loopback (tests.unit.test_security.ServerApi.test_server_bound_to_loopback) ... ok
+test_static_traversal_blocked (tests.unit.test_security.ServerApi.test_static_traversal_blocked) ... ok
+test_token_required (tests.unit.test_security.ServerApi.test_token_required) ... ok
+ok
+test_complete_but_late_is_not_timely_and_not_combined_compliant (tests.unit.test_vitalsets.Compliance.test_complete_but_late_is_not_timely_and_not_combined_compliant) ... ok
+test_duplicate_timestamps (tests.unit.test_vitalsets.Compliance.test_duplicate_timestamps) ... ok
+test_extra_records_do_not_hide_an_incomplete_required_check (tests.unit.test_vitalsets.Compliance.test_extra_records_do_not_hide_an_incomplete_required_check) ... ok
+test_five_expected_three_complete_is_3_of_5 (tests.unit.test_vitalsets.Compliance.test_five_expected_three_complete_is_3_of_5) ... ok
+test_five_of_five_and_four_of_five (tests.unit.test_vitalsets.Compliance.test_five_of_five_and_four_of_five) ... ok
+test_missing_required_checks (tests.unit.test_vitalsets.Compliance.test_missing_required_checks) ... ok
+test_numerator_never_exceeds_expected (tests.unit.test_vitalsets.Compliance.test_numerator_never_exceeds_expected) ... ok
+test_record_at_admission_never_counts (tests.unit.test_vitalsets.Compliance.test_record_at_admission_never_counts) ... ok
+test_zero_expected_is_not_applicable_no_division (tests.unit.test_vitalsets.Compliance.test_zero_expected_is_not_applicable_no_division) ... ok
+test_all_five_valid (tests.unit.test_vitalsets.Readings.test_all_five_valid) ... ok
+test_blood_pressure_variants (tests.unit.test_vitalsets.Readings.test_blood_pressure_variants) ... ok
+test_each_reading_missing (tests.unit.test_vitalsets.Readings.test_each_reading_missing) ... ok
+test_each_reading_zero_or_negative (tests.unit.test_vitalsets.Readings.test_each_reading_zero_or_negative) ... ok
+test_invalid_numeric_text_and_nonfinite (tests.unit.test_vitalsets.Readings.test_invalid_numeric_text_and_nonfinite) ... ok
+test_numeric_strings_accepted (tests.unit.test_vitalsets.Readings.test_numeric_strings_accepted) ... ok
+
+----------------------------------------------------------------------
+Ran 162 tests in 53.121s
+
+OK (skipped=2)

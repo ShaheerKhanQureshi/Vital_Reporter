@@ -1,0 +1,6 @@
+test_reproduces_benchmark (tests.regression.test_october.October.test_reproduces_benchmark) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 128.613s
+
+OK

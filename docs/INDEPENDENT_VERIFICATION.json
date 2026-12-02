@@ -1,0 +1,16 @@
+{
+ "independent_visits": 80339,
+ "exclusions": {
+  "invalid_ward": 12,
+  "no_discharge": 17
+ },
+ "vs_engine": {
+  "only_independent": 0,
+  "only_engine": 0,
+  "field_mismatches": {}
+ },
+ "vs_reference": {
+  "only_reference": 0,
+  "mismatches": {}
+ }
+}

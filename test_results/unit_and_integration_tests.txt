@@ -1,0 +1,180 @@
+test_cancel_after_workbook_creation_before_verification_leaves_nothing (tests.integration.test_corrections.AtomicOutput.test_cancel_after_workbook_creation_before_verification_leaves_nothing) ... ok
+test_cancel_during_publish_stage_leaves_nothing (tests.integration.test_corrections.AtomicOutput.test_cancel_during_publish_stage_leaves_nothing) ... ok
+test_locked_destination_is_reported_not_overwritten (tests.integration.test_corrections.AtomicOutput.test_locked_destination_is_reported_not_overwritten) ... /home/claude/childlife-vital-reporter/tests/integration/test_corrections.py:62: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmptozkw7tk/o.xlsx'>
+  open(out, "wb").write(b"locked content")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/childlife-vital-reporter/tests/integration/test_corrections.py:76: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmptozkw7tk/o.xlsx'>
+  self.assertEqual(open(out, "rb").read(), b"locked content")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_publish_atomic_replaces_whole_file (tests.integration.test_corrections.AtomicOutput.test_publish_atomic_replaces_whole_file) ... /home/claude/childlife-vital-reporter/tests/integration/test_corrections.py:81: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpndyli7a8/a'>
+  open(a, "wb").write(b"new"); open(b, "wb").write(b"old")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/childlife-vital-reporter/tests/integration/test_corrections.py:81: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpndyli7a8/b'>
+  open(a, "wb").write(b"new"); open(b, "wb").write(b"old")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/childlife-vital-reporter/tests/integration/test_corrections.py:83: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpndyli7a8/b'>
+  self.assertEqual(open(b, "rb").read(), b"new")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_success_publishes_atomically_and_cleans_temp (tests.integration.test_corrections.AtomicOutput.test_success_publishes_atomically_and_cleans_temp) ... ok
+test_verification_failure_publishes_nothing_and_keeps_existing_file (tests.integration.test_corrections.AtomicOutput.test_verification_failure_publishes_nothing_and_keeps_existing_file) ... /home/claude/childlife-vital-reporter/tests/integration/test_corrections.py:41: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpy_lrqa6l/o.xlsx'>
+  open(out, "wb").write(b"previous good report")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/childlife-vital-reporter/tests/integration/test_corrections.py:49: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpy_lrqa6l/o.xlsx'>
+  self.assertEqual(open(out, "rb").read(), b"previous good report")      # existing destination untouched
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_1904_serial_conversion_equals_1900 (tests.integration.test_corrections.DateSystems.test_1904_serial_conversion_equals_1900) ... ok
+test_full_report_in_1904_workbook_verifies_and_keeps_epoch (tests.integration.test_corrections.DateSystems.test_full_report_in_1904_workbook_verifies_and_keeps_epoch) ... ok
+test_same_visit_gives_identical_results_in_1900_and_1904_workbooks (tests.integration.test_corrections.DateSystems.test_same_visit_gives_identical_results_in_1900_and_1904_workbooks) ... ok
+test_serials_in_leap_defect_zone_and_garbage_are_invalid (tests.integration.test_corrections.DateSystems.test_serials_in_leap_defect_zone_and_garbage_are_invalid) ... ok
+test_missing_workbook_parts (tests.integration.test_corrections.MalformedWorkbooks.test_missing_workbook_parts) ... inspect failed: KeyError
+ok
+test_truncated_sheet_xml_gives_friendly_failure_not_crash (tests.integration.test_corrections.MalformedWorkbooks.test_truncated_sheet_xml_gives_friendly_failure_not_crash) ... inspect failed: XMLSyntaxError
+ok
+test_xml_entity_bomb_does_not_expand (tests.integration.test_corrections.MalformedWorkbooks.test_xml_entity_bomb_does_not_expand) ... ok
+test_each_month_from_one_combined_source_no_double_counting_and_no_split_encounters (tests.integration.test_corrections.MonthlyFromCombinedSource.test_each_month_from_one_combined_source_no_double_counting_and_no_split_encounters) ... ok
+test_two_independent_workbooks_from_one_source (tests.integration.test_corrections.MonthlyFromCombinedSource.test_two_independent_workbooks_from_one_source) ... ok
+test_rerun_replaces_stale_continuation_sheets (tests.integration.test_corrections.RowLimitOverflow.test_rerun_replaces_stale_continuation_sheets) ... ok
+test_set_event_table_overflow (tests.integration.test_corrections.RowLimitOverflow.test_set_event_table_overflow) ... ok
+test_tamper_detected_when_a_row_is_missing (tests.integration.test_corrections.RowLimitOverflow.test_tamper_detected_when_a_row_is_missing) ... ok
+test_visit_table_overflows_to_continuation_sheets_without_loss (tests.integration.test_corrections.RowLimitOverflow.test_visit_table_overflows_to_continuation_sheets_without_loss) ... ok
+test_conflicting_admission_dates_excluded (tests.integration.test_corrections.TimestampPolicy.test_conflicting_admission_dates_excluded) ... ok
+test_conflicting_discharge_dates_excluded (tests.integration.test_corrections.TimestampPolicy.test_conflicting_discharge_dates_excluded) ... ok
+test_negative_los_excluded (tests.integration.test_corrections.TimestampPolicy.test_negative_los_excluded) ... ok
+test_null_vital_placeholder_row_is_not_an_actual_vital (tests.integration.test_corrections.TimestampPolicy.test_null_vital_placeholder_row_is_not_an_actual_vital) ... ok
+test_partially_invalid_admission_excluded (tests.integration.test_corrections.TimestampPolicy.test_partially_invalid_admission_excluded) ... ok
+test_partially_missing_discharge_is_not_scored_from_convenient_rows (tests.integration.test_corrections.TimestampPolicy.test_partially_missing_discharge_is_not_scored_from_convenient_rows) ... ok
+test_unreadable_vital_time_makes_visit_unscorable (tests.integration.test_corrections.TimestampPolicy.test_unreadable_vital_time_makes_visit_unscorable) ... ok
+test_vitals_before_admission_and_after_discharge_are_counted_and_never_timely (tests.integration.test_corrections.TimestampPolicy.test_vitals_before_admission_and_after_discharge_are_counted_and_never_timely) ... ok
+test_cancel_terminates_a_running_worker_process (tests.integration.test_corrections.WorkerProcess.test_cancel_terminates_a_running_worker_process) ... /usr/lib/python3.12/unittest/case.py:589: ResourceWarning: unclosed file <_io.TextIOWrapper name=4 encoding='utf-8'>
+  if method() is not None:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_forced_termination_when_worker_ignores_cooperative_cancel (tests.integration.test_corrections.WorkerProcess.test_forced_termination_when_worker_ignores_cooperative_cancel) ... ok
+test_second_job_refused_while_one_is_active (tests.integration.test_corrections.WorkerProcess.test_second_job_refused_while_one_is_active) ... ok
+test_shutdown_stops_running_worker (tests.integration.test_corrections.WorkerProcess.test_shutdown_stops_running_worker) ... ok
+test_worker_completes_and_publishes (tests.integration.test_corrections.WorkerProcess.test_worker_completes_and_publishes) ... ok
+test_worker_crash_is_detected_and_reported (tests.integration.test_corrections.WorkerProcess.test_worker_crash_is_detected_and_reported) ... worker exited with code -9 and no result
+ok
+test_cancel_leaves_no_output (tests.integration.test_pipeline.FullRun.test_cancel_leaves_no_output) ... ok
+test_full_generation_and_source_preservation (tests.integration.test_pipeline.FullRun.test_full_generation_and_source_preservation) ... /home/claude/childlife-vital-reporter/tests/integration/test_pipeline.py:263: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp30cmkgfh/in.xlsx'>
+  before = open(src, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/childlife-vital-reporter/tests/integration/test_pipeline.py:267: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp30cmkgfh/in.xlsx'>
+  self.assertEqual(open(src, "rb").read(), before)               # original input never modified
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_output_may_not_overwrite_input (tests.integration.test_pipeline.FullRun.test_output_may_not_overwrite_input) ... ok
+test_duplicate_header_error (tests.integration.test_pipeline.Schema.test_duplicate_header_error) ... ok
+test_missing_required_column_message (tests.integration.test_pipeline.Schema.test_missing_required_column_message) ... ok
+test_not_a_workbook (tests.integration.test_pipeline.Schema.test_not_a_workbook) ... /home/claude/childlife-vital-reporter/tests/integration/test_pipeline.py:250: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpv9wacxj6/x.xlsx'>
+  d = tempfile.mkdtemp(); p = os.path.join(d, "x.xlsx"); open(p, "wb").write(b"not a zip")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_similar_header_not_silently_mapped (tests.integration.test_pipeline.Schema.test_similar_header_not_silently_mapped) ... ok
+test_conflicting_overlap_blocks (tests.integration.test_pipeline.Sheets.test_conflicting_overlap_blocks) ... ok
+test_contained_hidden_sheet_not_double_counted (tests.integration.test_pipeline.Sheets.test_contained_hidden_sheet_not_double_counted) ... ok
+test_header_not_in_row_one_and_sheet_not_first (tests.integration.test_pipeline.Sheets.test_header_not_in_row_one_and_sheet_not_first) ... ok
+test_identical_and_disjoint_and_partial (tests.integration.test_pipeline.Sheets.test_identical_and_disjoint_and_partial) ... ok
+test_repeated_timestamps_within_one_sheet_are_kept (tests.integration.test_pipeline.Sheets.test_repeated_timestamps_within_one_sheet_are_kept) ... ok
+test_visit_split_across_sheets_is_combined (tests.integration.test_pipeline.Sheets.test_visit_split_across_sheets_is_combined) ... ok
+test_admission_outside_month_not_in_cohort (tests.integration.test_pipeline.Visits.test_admission_outside_month_not_in_cohort) ... ok
+test_cohort_uses_admission_and_does_not_truncate_los (tests.integration.test_pipeline.Visits.test_cohort_uses_admission_and_does_not_truncate_los) ... ok
+test_conflicting_site_excluded_not_assigned (tests.integration.test_pipeline.Visits.test_conflicting_site_excluded_not_assigned) ... ok
+test_critical_10h_visit (tests.integration.test_pipeline.Visits.test_critical_10h_visit) ... ok
+test_identifiers_keep_precision_and_text (tests.integration.test_pipeline.Visits.test_identifiers_keep_precision_and_text) ... ok
+test_invalid_timestamps (tests.integration.test_pipeline.Visits.test_invalid_timestamps) ... ok
+test_invalid_wards_exclude_whole_visit (tests.integration.test_pipeline.Visits.test_invalid_wards_exclude_whole_visit) ... ok
+test_missing_discharge_is_flagged_not_invented (tests.integration.test_pipeline.Visits.test_missing_discharge_is_flagged_not_invented) ... ok
+test_mixed_wards_critical_if_any_critical (tests.integration.test_pipeline.Visits.test_mixed_wards_critical_if_any_critical) ... ok
+test_multiple_genuine_readings_one_visit (tests.integration.test_pipeline.Visits.test_multiple_genuine_readings_one_visit) ... ok
+test_negative_los (tests.integration.test_pipeline.Visits.test_negative_los) ... ok
+test_noncritical_10h_visit (tests.integration.test_pipeline.Visits.test_noncritical_10h_visit) ... ok
+test_observation_case_insensitive (tests.integration.test_pipeline.Visits.test_observation_case_insensitive) ... ok
+test_optional_exclude_policy_counts_but_removes (tests.integration.test_pipeline.Visits.test_optional_exclude_policy_counts_but_removes) ... ok
+test_priority3_excluded_int_and_text (tests.integration.test_pipeline.Visits.test_priority3_excluded_int_and_text) ... ok
+test_reconciliation_checks_pass (tests.integration.test_pipeline.Visits.test_reconciliation_checks_pass) ... ok
+test_same_mrno_different_visitno_are_separate_visits (tests.integration.test_pipeline.Visits.test_same_mrno_different_visitno_are_separate_visits) ... ok
+test_site_average_los_is_visit_weighted (tests.integration.test_pipeline.Visits.test_site_average_los_is_visit_weighted) ... ok
+test_site_status_exactly_50_is_compliant (tests.integration.test_pipeline.Visits.test_site_status_exactly_50_is_compliant) ... ok
+test_text_visitno_retained_verbatim_and_flagged (tests.integration.test_pipeline.Visits.test_text_visitno_retained_verbatim_and_flagged) ... ok
+test_text_visitno_visits_keyed_by_mrno_and_text (tests.integration.test_pipeline.Visits.test_text_visitno_visits_keyed_by_mrno_and_text) ... ok
+test_unusable_visitno_excluded (tests.integration.test_pipeline.Visits.test_unusable_visitno_excluded) ... ok
+test_ward_source_values_preserved_exactly (tests.integration.test_pipeline.Visits.test_ward_source_values_preserved_exactly) ... ok
+test_zero_expected_visit_is_compliant_baseline (tests.integration.test_pipeline.Visits.test_zero_expected_visit_is_compliant_baseline) ... ok
+test_broken_chart_range_is_detected (tests.integration.test_readback_and_scale.IndependentReadBack.test_broken_chart_range_is_detected) ... ok
+test_changed_set_event_value_is_detected (tests.integration.test_readback_and_scale.IndependentReadBack.test_changed_set_event_value_is_detected) ... ok
+test_changed_site_status_or_percentage_is_detected (tests.integration.test_readback_and_scale.IndependentReadBack.test_changed_site_status_or_percentage_is_detected) ... ok
+test_changed_visit_status_in_written_file_is_detected (tests.integration.test_readback_and_scale.IndependentReadBack.test_changed_visit_status_in_written_file_is_detected) ... ok
+test_dropped_visit_row_is_detected (tests.integration.test_readback_and_scale.IndependentReadBack.test_dropped_visit_row_is_detected) ... ok
+test_unavailable_set_sheet_cannot_hide_numbers (tests.integration.test_readback_and_scale.IndependentReadBack.test_unavailable_set_sheet_cannot_hide_numbers) ... ok
+test_untampered_output_passes_all_checks (tests.integration.test_readback_and_scale.IndependentReadBack.test_untampered_output_passes_all_checks) ... ok
+test_large_synthetic_workbook_end_to_end (tests.integration.test_readback_and_scale.LargeWorkbook.test_large_synthetic_workbook_end_to_end) ... skipped 'slow: set CLVCR_RUN_SLOW=1'
+test_launch_background_job_cancel_and_clean_shutdown (tests.integration.test_readback_and_scale.LaunchAndShutdown.test_launch_background_job_cancel_and_clean_shutdown) ... skipped 'slow: set CLVCR_RUN_SMOKE=1'
+test_duplicate_set_ids_across_events_not_double_counted (tests.integration.test_readback_and_scale.SetBoundariesEndToEnd.test_duplicate_set_ids_across_events_not_double_counted) ... ok
+test_event_to_set_mapping_component_rows_do_not_create_sets (tests.integration.test_readback_and_scale.SetBoundariesEndToEnd.test_event_to_set_mapping_component_rows_do_not_create_sets) ... ok
+test_exactly_five_vs_four_sets_and_missing_event_in_written_reports (tests.integration.test_readback_and_scale.SetBoundariesEndToEnd.test_exactly_five_vs_four_sets_and_missing_event_in_written_reports) ... ok
+test_rows_without_event_identifier_are_not_assigned_to_any_event (tests.integration.test_readback_and_scale.SetBoundariesEndToEnd.test_rows_without_event_identifier_are_not_assigned_to_any_event) ... ok
+test_six_sets_satisfy_minimum_of_five (tests.integration.test_readback_and_scale.SetBoundariesEndToEnd.test_six_sets_satisfy_minimum_of_five) ... ok
+test_reproduces_benchmark (tests.regression.test_october.October.test_reproduces_benchmark) ... skipped 'regression files / flag not set'
+test_spec_examples (tests.unit.test_independent_oracle.HandComputed.test_spec_examples) ... ok
+test_random_visits_agree_field_by_field (tests.unit.test_independent_oracle.RandomAgainstOracle.test_random_visits_agree_field_by_field) ... ok
+test_boundaries_not_rounded (tests.unit.test_monitoring.ExpectedVitals.test_boundaries_not_rounded) ... ok
+test_los_exactly_one_interval_requires_one_vital (tests.unit.test_monitoring.ExpectedVitals.test_los_exactly_one_interval_requires_one_vital) ... ok
+test_los_shorter_than_interval_is_zero_expected_and_compliant (tests.unit.test_monitoring.ExpectedVitals.test_los_shorter_than_interval_is_zero_expected_and_compliant) ... ok
+test_table_from_specification (tests.unit.test_monitoring.ExpectedVitals.test_table_from_specification) ... ok
+test_admission_timestamp_is_not_a_vital (tests.unit.test_monitoring.Timing.test_admission_timestamp_is_not_a_vital) ... ok
+test_all_or_nothing_even_when_timely_count_is_enough (tests.unit.test_monitoring.Timing.test_all_or_nothing_even_when_timely_count_is_enough) ... ok
+test_final_gap_to_discharge_exceeding_interval (tests.unit.test_monitoring.Timing.test_final_gap_to_discharge_exceeding_interval) ... ok
+test_five_expected_five_timely (tests.unit.test_monitoring.Timing.test_five_expected_five_timely) ... ok
+test_five_expected_four_timely (tests.unit.test_monitoring.Timing.test_five_expected_four_timely) ... ok
+test_five_expected_one_late (tests.unit.test_monitoring.Timing.test_five_expected_one_late) ... ok
+test_missing_late_never_negative_and_capped_at_expected (tests.unit.test_monitoring.Timing.test_missing_late_never_negative_and_capped_at_expected) ... ok
+test_multiple_early_readings_then_excessive_gap (tests.unit.test_monitoring.Timing.test_multiple_early_readings_then_excessive_gap) ... ok
+test_multiple_genuine_readings_each_counted (tests.unit.test_monitoring.Timing.test_multiple_genuine_readings_each_counted) ... ok
+test_negative_los_rejected (tests.unit.test_monitoring.Timing.test_negative_los_rejected) ... ok
+test_no_vitals (tests.unit.test_monitoring.Timing.test_no_vitals) ... ok
+test_noncritical_boundaries (tests.unit.test_monitoring.Timing.test_noncritical_boundaries) ... ok
+test_one_second_late_is_late (tests.unit.test_monitoring.Timing.test_one_second_late_is_late) ... ok
+test_vital_after_discharge_never_timely (tests.unit.test_monitoring.Timing.test_vital_after_discharge_never_timely) ... ok
+test_vital_before_admission_never_timely (tests.unit.test_monitoring.Timing.test_vital_before_admission_never_timely) ... ok
+test_vital_exactly_on_boundary_is_timely (tests.unit.test_monitoring.Timing.test_vital_exactly_on_boundary_is_timely) ... ok
+test_filename_sanitised (tests.unit.test_security.GuardUnits.test_filename_sanitised) ... ok
+test_host_and_origin (tests.unit.test_security.GuardUnits.test_host_and_origin) ... ok
+test_macro_workbook_rejected (tests.unit.test_security.GuardUnits.test_macro_workbook_rejected) ... ok
+test_within (tests.unit.test_security.GuardUnits.test_within) ... ok
+test_zip_bomb_rejected (tests.unit.test_security.GuardUnits.test_zip_bomb_rejected) ... ok
+test_cross_origin_post_rejected (tests.unit.test_security.ServerApi.test_cross_origin_post_rejected) ... ok
+test_page_has_no_external_resources_and_csp (tests.unit.test_security.ServerApi.test_page_has_no_external_resources_and_csp) ... ok
+test_server_bound_to_loopback (tests.unit.test_security.ServerApi.test_server_bound_to_loopback) ... ok
+test_static_traversal_blocked (tests.unit.test_security.ServerApi.test_static_traversal_blocked) ... ok
+test_token_required (tests.unit.test_security.ServerApi.test_token_required) ... ok
+test_upload_validation_and_full_job (tests.unit.test_security.ServerApi.test_upload_validation_and_full_job) ... /home/claude/childlife-vital-reporter/tests/unit/test_security.py:97: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmppanpd7qe/a.xlsx'>
+  st, b = self.call("POST", "/api/upload?name=a.xlsx", raw=open(src, "rb").read(), headers=h)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_full_report_with_set_data (tests.unit.test_sets.SchemaPipeline.test_full_report_with_set_data) ... ok
+test_missing_schema_means_unavailable_not_zero (tests.unit.test_sets.SchemaPipeline.test_missing_schema_means_unavailable_not_zero) ... ok
+test_pipeline_model_a_from_workbook (tests.unit.test_sets.SchemaPipeline.test_pipeline_model_a_from_workbook) ... ok
+test_schema_column_missing_in_workbook_marks_unavailable (tests.unit.test_sets.SchemaPipeline.test_schema_column_missing_in_workbook_marks_unavailable) ... ok
+test_schema_requires_approval_and_valid_model (tests.unit.test_sets.SchemaPipeline.test_schema_requires_approval_and_valid_model) ... ok
+test_complete_sets_but_late_timing_is_not_overall_compliant (tests.unit.test_sets.SetModelA.test_complete_sets_but_late_timing_is_not_overall_compliant) ... ok
+test_duplicate_set_ids_not_counted_twice (tests.unit.test_sets.SetModelA.test_duplicate_set_ids_not_counted_twice) ... ok
+test_five_sets_every_event (tests.unit.test_sets.SetModelA.test_five_sets_every_event) ... ok
+test_missing_required_event_stays_visible (tests.unit.test_sets.SetModelA.test_missing_required_event_stays_visible) ... ok
+test_missing_set_identifiers_not_counted (tests.unit.test_sets.SetModelA.test_missing_set_identifiers_not_counted) ... ok
+test_multiple_component_rows_of_one_event_do_not_inflate (tests.unit.test_sets.SetModelA.test_multiple_component_rows_of_one_event_do_not_inflate) ... ok
+test_one_event_with_four_sets_fails_whole_visit (tests.unit.test_sets.SetModelA.test_one_event_with_four_sets_fails_whole_visit) ... ok
+test_zero_expected_events_vacuously_complete (tests.unit.test_sets.SetModelA.test_zero_expected_events_vacuously_complete) ... ok
+test_authoritative_counts (tests.unit.test_sets.SetModelB.test_authoritative_counts) ... ok
+test_component_row_count_is_not_a_set_count (tests.unit.test_sets.SetModelB.test_component_row_count_is_not_a_set_count) ... ok
+test_negative_or_conflicting_counts_invalid (tests.unit.test_sets.SetModelB.test_negative_or_conflicting_counts_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 134 tests in 24.725s
+
+OK (skipped=3)
+sys:1: ResourceWarning: unclosed <socket.socket fd=3, family=2, type=1, proto=0, laddr=('127.0.0.1', 34137)>
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name=8 encoding='utf-8'>

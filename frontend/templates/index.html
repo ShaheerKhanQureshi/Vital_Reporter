@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="cl-token" content="{{TOKEN}}">
+<title>ChildLife Vital Compliance Reporter</title>
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>ChildLife Vital Compliance Reporter</h1>
+    <p>Smart validation &bull; Main window-based five-parameter compliance &bull; Historical monitoring comparison</p>
+  </div>
+  <button id="btnExit" class="btn ghost" title="Stop the local server and close the application">Exit Application</button>
+</header>
+
+<main>
+  <section class="card" aria-labelledby="hA">
+    <h2 id="hA"><span class="step">1</span> Select Excel File</h2>
+    <div class="row">
+      <input type="file" id="file" accept=".xlsx" hidden>
+      <button id="btnPick" class="btn primary">Select Excel File</button>
+      <button id="btnClear" class="btn ghost" hidden>Change File</button>
+    </div>
+    <div id="fileInfo" class="muted" aria-live="polite">No file selected. Only .xlsx workbooks are accepted. Nothing leaves this computer; your file is never modified.</div>
+    <div id="uploadBar" class="bar" hidden><div></div></div>
+  </section>
+
+  <section class="card" id="cardPre" aria-labelledby="hB" hidden>
+    <h2 id="hB"><span class="step">2</span> Smart Preflight</h2>
+    <div id="preStatus" class="muted" aria-live="polite"></div>
+    <div id="preBar" class="bar" hidden><div></div></div>
+    <table id="dash" class="tbl" hidden><thead><tr><th>Validation item</th><th>Result</th></tr></thead><tbody></tbody></table>
+    <div id="readyBanner" class="banner" hidden></div>
+    <div id="srcNote" class="muted small" hidden></div>
+    <h3 id="colsTitle" hidden>Source columns: include / ignore / review</h3>
+    <div class="muted small" id="colsHelp" hidden>Ignoring a column only stops it being used; your source data is never changed. Columns that feed a mandatory field or one of the five mandatory vital parameters (primary or _M) cannot be ignored. Excluding patient records is a separate, policy-controlled action.</div>
+    <div class="scroll"><table id="cols" class="tbl" hidden><thead><tr><th>Worksheet</th><th>Source header</th><th>Mapped to</th><th>Role</th><th>Approval</th><th>Action</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="card" id="cardAssist" aria-labelledby="hC" hidden>
+    <h2 id="hC"><span class="step">3</span> Data Validation Assistant</h2>
+    <div class="row wrap">
+      <label>Reviewer name <input type="text" id="reviewer" maxlength="60" autocomplete="off"></label>
+      <button id="btnRevalidate" class="btn ghost">Retry Validation</button>
+    </div>
+    <div class="muted small">Approvals need a reviewer name and a reason; they are saved with an audit record and apply only to this exact source layout. They never repair missing or contradictory patient data.</div>
+    <div id="issues"></div>
+  </section>
+
+  <section class="card" id="cardMonths" aria-labelledby="hD" hidden>
+    <h2 id="hD"><span class="step">4</span> Reporting Months</h2>
+    <div id="monthList" class="row wrap"></div>
+    <div class="row wrap">
+      <label class="cutoff">Reporting cutoff (partial month only, optional)
+        <input type="datetime-local" id="cutoff"></label>
+    </div>
+    <div id="monthNote" class="muted"></div>
+    <div class="muted">A visit belongs to the month of its raw admission time. LOS is never truncated at month end. One separate workbook is created per selected month.</div>
+  </section>
+
+  <section class="card" id="cardGen" aria-labelledby="hE" hidden>
+    <h2 id="hE"><span class="step">5</span> Generate Reports</h2>
+    <div class="row">
+      <button id="btnGen" class="btn primary" disabled>Generate Reports</button>
+      <button id="btnCancel" class="btn danger" hidden>Cancel Safely</button>
+    </div>
+    <ol id="steps" class="steps"></ol>
+    <div id="stage" class="stage" aria-live="polite"></div>
+    <div id="genBar" class="bar" hidden><div></div></div>
+    <div class="muted small">Elapsed time is shown; no remaining-time estimate is made. A percentage appears only when progress is measurable.</div>
+  </section>
+
+  <section class="card" id="done" aria-labelledby="hF" hidden>
+    <h2 id="hF"><span class="step">6</span> Result</h2>
+    <div id="doneBanner" class="banner" role="status"></div>
+    <div id="doneInfo"></div>
+    <div id="downloads" class="row wrap"></div>
+    <div class="row wrap">
+      <button id="btnFolder" class="btn ghost">Open Output Folder</button>
+      <button id="btnVal" class="btn ghost">View Validation Summary</button>
+      <button id="btnRetry" class="btn ghost" hidden>Retry</button>
+    </div>
+    <div id="valDetail" hidden></div>
+  </section>
+</main>
+<footer>Engine {{ENGINE}} &bull; Configuration {{CONFIG}} &bull; Runs entirely on this computer (127.0.0.1). Aggregate statistics only are shown here; patient-level rows exist only in the Excel file.</footer>
+<script src="/static/js/app.js"></script>
+</body>
+</html>

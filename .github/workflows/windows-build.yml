@@ -1,0 +1,19 @@
+# Builds and smoke-tests the Windows executable on a real Windows runner (GitHub Actions, windows-latest).
+# This is the intended route to a tested .exe when no local Windows machine is available.
+name: windows-build
+on: [workflow_dispatch, push]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", architecture: "x64" }
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -t . -v
+      - run: python -m PyInstaller --noconfirm pyinstaller.spec
+      - run: powershell -ExecutionPolicy Bypass -File scripts\verify_build.ps1 -Python python
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ChildLifeVitalCompliance-windows
+          path: dist/ChildLifeVitalCompliance/

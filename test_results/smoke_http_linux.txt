@@ -1,0 +1,27 @@
+INFO  browser_opened = False
+PASS  GUI page served from 127.0.0.1  
+PASS  Static assets served  
+PASS  API without session token is refused  
+PASS  Cross-origin POST is refused  
+PASS  POST without JSON content type is refused (415)  
+PASS  Upload of an .xlsx workbook  200
+PASS  Workbook inspection / validation  
+PASS  Preflight starts a background job  200
+PASS  Preflight finished: complete scan, ready = Yes, months detected  Yes
+PASS  No download for a preflight job (no file exists)  404
+PASS  Generate starts a background job  200
+PASS  A second simultaneous job is refused (409)  409
+PASS  Job finished as Partial (no set data) with progress reported  partial
+PASS  Download returns the verified .xlsx  32202 bytes
+PASS  Download of a non-existent output index is refused (404)  404
+PASS  Running job was cancelled (worker stopped, state = cancelled)  cancelled
+PASS  Cancelled job published no workbook and left no partial file  []
+PASS  Cancelled job's temporary files and half-built staging data were removed (only the earlier file's reusable stage remains)  ['stage_d3c4b6c9a304.sqlite']
+PASS  Exit request accepted  
+PASS  Server stopped listening after exit  
+PASS  Instance lock file removed  
+PASS  Application process has exited (no orphan)  
+PASS  Staged patient data was deleted on exit  
+RESULT: ALL PASSED
+exit=0
+app exited code 0

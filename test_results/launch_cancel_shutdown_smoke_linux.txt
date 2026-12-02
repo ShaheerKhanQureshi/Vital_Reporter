@@ -1,0 +1,6 @@
+test_launch_background_job_cancel_and_clean_shutdown (tests.integration.test_readback_and_scale.LaunchAndShutdown.test_launch_background_job_cancel_and_clean_shutdown) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 8.867s
+
+OK

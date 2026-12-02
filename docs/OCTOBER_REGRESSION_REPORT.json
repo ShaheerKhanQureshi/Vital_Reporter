@@ -1,0 +1,431 @@
+{
+ "production_policy": {
+  "totals": {
+   "eligible_visits": [
+    80339,
+    80339
+   ],
+   "compliant": [
+    61667,
+    61667
+   ],
+   "expected": [
+    250857,
+    250857
+   ],
+   "actual": [
+    501176,
+    501176
+   ],
+   "timely": [
+    396908,
+    396908
+   ],
+   "site_category_groups": [
+    32,
+    32
+   ]
+  },
+  "site_mismatches": [],
+  "visit_mismatch_counts": {
+   "compared": 80339,
+   "mismatch_ward_exact_vs_reference_display": 1257,
+   "mismatch_ward_case_insensitive": 15
+  },
+  "samples": {
+   "ward_exact_vs_reference_display": [
+    [
+     "10250100298",
+     "2"
+    ],
+    [
+     "10260185314",
+     "2"
+    ],
+    [
+     "10260188214",
+     "2"
+    ]
+   ],
+   "ward_case_insensitive": [
+    [
+     "11260130187",
+     "1"
+    ],
+    [
+     "14260237758",
+     "1"
+    ],
+    [
+     "14260239723",
+     "1"
+    ]
+   ]
+  },
+  "only_in_engine": 0,
+  "only_in_reference": 0,
+  "only_in_reference_keys_sample": [],
+  "only_in_engine_keys_sample": [],
+  "engine_counts": {
+   "rows_scanned_total": 837314,
+   "rows_duplicate_sheet_records": 291233,
+   "rows_embedded_header": 1,
+   "rows_invalid_mrno": 0,
+   "rows_invalid_visitno": 0,
+   "visits_invalid_visitno": 0,
+   "rows_text_visitno": 63,
+   "visits_text_visitno_scanned": 22,
+   "visits_scanned": 118415,
+   "rows_priority3_excluded": 41493,
+   "rows_invalid_admission": 0,
+   "rows_vital_timestamps_actual": 501176,
+   "vitals_at_admission": 11045,
+   "vitals_before_admission": 0,
+   "vitals_after_discharge": 940,
+   "vitals_duplicate_in_stay": 8,
+   "visits_multiple_wards": 13876,
+   "visits_priority3_excluded": 38047,
+   "visits_excluded_missing_discharge": 17,
+   "visits_excluded_invalid_ward": 12,
+   "rows_invalid_ward": 16,
+   "visits_text_visitno_eligible": 19,
+   "visits_text_visitno_compliant": 18,
+   "visits_eligible": 80339,
+   "visits_compliant": 61667,
+   "visits_non_compliant": 18672,
+   "visits_eligible_critical": 24979,
+   "visits_eligible_non_critical": 55360,
+   "visits_zero_expected": 39426,
+   "visits_with_expected": 40913,
+   "sites": 16,
+   "site_category_groups": 32
+  }
+ },
+ "alternative_exclude_text_visitno": {
+  "totals": {
+   "eligible_visits": [
+    80320,
+    80339
+   ],
+   "compliant": [
+    61649,
+    61667
+   ],
+   "expected": [
+    250850,
+    250857
+   ],
+   "actual": [
+    501116,
+    501176
+   ],
+   "timely": [
+    396849,
+    396908
+   ],
+   "site_category_groups": [
+    32,
+    32
+   ]
+  },
+  "site_mismatches": [
+   [
+    "CHK",
+    "Critical",
+    [
+     [
+      "visits",
+      1381,
+      1382
+     ],
+     [
+      "expected",
+      3938,
+      3939
+     ],
+     [
+      "actual",
+      10071,
+      10074
+     ],
+     [
+      "timely",
+      9430,
+      9432
+     ],
+     [
+      "avg_los",
+      6.679040824684216,
+      6.676858760856813
+     ]
+    ]
+   ],
+   [
+    "CHK",
+    "Non-Critical",
+    [
+     [
+      "visits",
+      2415,
+      2424
+     ],
+     [
+      "compliant",
+      2273,
+      2282
+     ],
+     [
+      "expected",
+      2281,
+      2283
+     ],
+     [
+      "actual",
+      9925,
+      9954
+     ],
+     [
+      "timely",
+      9577,
+      9606
+     ],
+     [
+      "avg_los",
+      5.818802323326448,
+      5.809008604581286
+     ]
+    ]
+   ],
+   [
+    "HYD",
+    "Non-Critical",
+    [
+     [
+      "visits",
+      4206,
+      4208
+     ],
+     [
+      "compliant",
+      4163,
+      4165
+     ],
+     [
+      "expected",
+      2509,
+      2510
+     ],
+     [
+      "actual",
+      18131,
+      18140
+     ],
+     [
+      "timely",
+      17448,
+      17457
+     ],
+     [
+      "avg_los",
+      4.368889688804355,
+      4.368904710539038
+     ]
+    ]
+   ],
+   [
+    "K-5",
+    "Non-Critical",
+    [
+     [
+      "visits",
+      3509,
+      3511
+     ],
+     [
+      "compliant",
+      3301,
+      3303
+     ],
+     [
+      "expected",
+      7709,
+      7710
+     ],
+     [
+      "actual",
+      21575,
+      21580
+     ],
+     [
+      "timely",
+      20874,
+      20879
+     ],
+     [
+      "avg_los",
+      10.61832445441882,
+      10.613485144941192
+     ]
+    ]
+   ],
+   [
+    "NICH",
+    "Non-Critical",
+    [
+     [
+      "visits",
+      3687,
+      3689
+     ],
+     [
+      "compliant",
+      3110,
+      3112
+     ],
+     [
+      "actual",
+      12141,
+      12144
+     ],
+     [
+      "timely",
+      11025,
+      11028
+     ],
+     [
+      "avg_los",
+      5.1219620456257795,
+      5.120191361327814
+     ]
+    ]
+   ],
+   [
+    "PIMS",
+    "Critical",
+    [
+     [
+      "visits",
+      2340,
+      2342
+     ],
+     [
+      "compliant",
+      1311,
+      1313
+     ],
+     [
+      "expected",
+      4987,
+      4989
+     ],
+     [
+      "actual",
+      13325,
+      13333
+     ],
+     [
+      "timely",
+      11511,
+      11519
+     ],
+     [
+      "avg_los",
+      5.270019571343776,
+      5.2685295596149535
+     ]
+    ]
+   ],
+   [
+    "PIMS",
+    "Non-Critical",
+    [
+     [
+      "visits",
+      3202,
+      3203
+     ],
+     [
+      "compliant",
+      3080,
+      3081
+     ],
+     [
+      "actual",
+      13301,
+      13304
+     ],
+     [
+      "timely",
+      12690,
+      12693
+     ],
+     [
+      "avg_los",
+      3.8935509487993603,
+      3.8924404392576095
+     ]
+    ]
+   ]
+  ],
+  "visit_mismatch_counts": {
+   "compared": 80320,
+   "mismatch_ward_exact_vs_reference_display": 1257,
+   "mismatch_ward_case_insensitive": 15
+  },
+  "samples": {
+   "ward_exact_vs_reference_display": [
+    [
+     "10250100298",
+     "2"
+    ],
+    [
+     "10260185314",
+     "2"
+    ],
+    [
+     "10260188214",
+     "2"
+    ]
+   ],
+   "ward_case_insensitive": [
+    [
+     "11260130187",
+     "1"
+    ],
+    [
+     "14260237758",
+     "1"
+    ],
+    [
+     "14260239723",
+     "1"
+    ]
+   ]
+  },
+  "only_in_engine": 0,
+  "only_in_reference": 19,
+  "only_in_reference_keys_sample": [
+   [
+    "15250093472",
+    "CMC"
+   ],
+   [
+    "15260128105",
+    "CMC"
+   ],
+   [
+    "17240004673",
+    "CMC"
+   ],
+   [
+    "17250020870",
+    "CMC"
+   ],
+   [
+    "17250022075",
+    "CMC"
+   ]
+  ],
+  "only_in_engine_keys_sample": []
+ }
+}
